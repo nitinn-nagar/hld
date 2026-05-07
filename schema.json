@@ -1,0 +1,35 @@
+{
+  "type": "object",
+  "properties": {
+    "executive_summary": {
+      "type": "string"
+    },
+    "leadership_insights": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "strategic_themes": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "action_items": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "emotional_tone": {
+      "type": "string"
+    },
+    "quotes": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  }
+}
